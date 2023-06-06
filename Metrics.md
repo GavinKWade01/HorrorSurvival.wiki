@@ -3,9 +3,6 @@ Before greyboxing it was important to determine and set up a standard metrics fo
 Narrowest Path
 > 2.2 Meters
 
-Standard Path
-> 3.2 Meters
-
 Standard Wall Width
 > 0.4 Meters
 
